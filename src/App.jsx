@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import profilePhoto from './assets/pranjal-photo.png';
 import {
   Code2,
   Terminal,
@@ -21,101 +22,6 @@ function GitHubIcon({ className = 'w-4 h-4' }) {
   return (
     <svg viewBox="0 0 24 24" fill="currentColor" className={className} aria-hidden="true">
       <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
-    </svg>
-  );
-}
-
-function GirlBitmojiAvatar() {
-  return (
-    <svg
-      viewBox="0 0 220 220"
-      className="w-full h-full rounded-full"
-      fill="none"
-      xmlns="http://www.w3.org/2000/svg"
-      role="img"
-      aria-label="Pranjal Gowda Avatar"
-    >
-      <defs>
-        <linearGradient id="avatarBg" x1="0" y1="0" x2="220" y2="220" gradientUnits="userSpaceOnUse">
-          <stop offset="0%" stopColor="#EFF6FF" />
-          <stop offset="55%" stopColor="#F0FDFA" />
-          <stop offset="100%" stopColor="#E0F2FE" />
-        </linearGradient>
-        <linearGradient id="blazerGrad" x1="50" y1="145" x2="170" y2="220" gradientUnits="userSpaceOnUse">
-          <stop offset="0%" stopColor="#1E293B" />
-          <stop offset="100%" stopColor="#0F172A" />
-        </linearGradient>
-      </defs>
-
-      {/* Soft Circular Backdrop */}
-      <circle cx="110" cy="110" r="110" fill="url(#avatarBg)" />
-      <circle cx="42" cy="54" r="14" fill="#DBEAFE" opacity="0.75" />
-      <circle cx="182" cy="72" r="10" fill="#CCFBF1" opacity="0.8" />
-
-      {/* Back Hair */}
-      <path
-        d="M54 96C54 55 78 34 110 34C142 34 166 55 166 96V166C166 177 156 184 146 182L134 176H86L74 182C64 184 54 177 54 166V96Z"
-        fill="#1F1614"
-      />
-      <path d="M60 112C54 134 55 158 63 175C68 164 70 146 70 128L60 112Z" fill="#2C1E1B" />
-      <path d="M160 112C166 134 165 158 157 175C152 164 150 146 150 128L160 112Z" fill="#2C1E1B" />
-
-      {/* Neck */}
-      <rect x="97" y="128" width="26" height="32" rx="11" fill="#E2A884" />
-      <path d="M97 132C102 138 118 138 123 132V143C116 147 104 147 97 143V132Z" fill="#CE916D" />
-
-      {/* Formal Blazer & Crisp White Shirt */}
-      <path d="M44 216C48 176 72 156 110 156C148 156 172 176 176 216H44Z" fill="url(#blazerGrad)" />
-      <path d="M88 157L110 212L132 157H88Z" fill="#FFFFFF" />
-      <path d="M95 154L110 173L92 178L86 160L95 154Z" fill="#F1F5F9" stroke="#CBD5E1" strokeWidth="1.2" />
-      <path d="M125 154L110 173L128 178L134 160L125 154Z" fill="#F1F5F9" stroke="#CBD5E1" strokeWidth="1.2" />
-      <path d="M105 170H115L113 179H107L105 170Z" fill="#2563EB" />
-      <path d="M107 179H113L116 208L110 215L104 208L107 179Z" fill="#1D4ED8" />
-      <path d="M86 158L103 216H85L72 174L86 158Z" fill="#334155" />
-      <path d="M134 158L117 216H135L148 174L134 158Z" fill="#334155" />
-
-      {/* Ears & Studs */}
-      <circle cx="71" cy="102" r="8" fill="#E8B28E" />
-      <circle cx="149" cy="102" r="8" fill="#E8B28E" />
-      <circle cx="71" cy="106" r="2.2" fill="#FBBF24" />
-      <circle cx="149" cy="106" r="2.2" fill="#FBBF24" />
-
-      {/* Face */}
-      <path
-        d="M72 88C72 64 89 48 110 48C131 48 148 64 148 88V101C148 124 131 140 110 140C89 140 72 124 72 101V88Z"
-        fill="#F1BE9B"
-      />
-      <ellipse cx="86" cy="109" rx="7.5" ry="4.5" fill="#F472B6" opacity="0.24" />
-      <ellipse cx="134" cy="109" rx="7.5" ry="4.5" fill="#F472B6" opacity="0.24" />
-
-      {/* Eyebrows & Expressive Eyes */}
-      <path d="M84 85C89 81.5 96 81.5 101 84" stroke="#231715" strokeWidth="2.8" strokeLinecap="round" />
-      <path d="M119 84C124 81.5 131 81.5 136 85" stroke="#231715" strokeWidth="2.8" strokeLinecap="round" />
-      <ellipse cx="93" cy="95" rx="6.5" ry="7" fill="#FFFFFF" />
-      <ellipse cx="127" cy="95" rx="6.5" ry="7" fill="#FFFFFF" />
-      <circle cx="93.5" cy="95.5" r="4.3" fill="#2A1B18" />
-      <circle cx="127.5" cy="95.5" r="4.3" fill="#2A1B18" />
-      <circle cx="95" cy="93.8" r="1.6" fill="#FFFFFF" />
-      <circle cx="129" cy="93.8" r="1.6" fill="#FFFFFF" />
-      <path d="M85.5 93C88 88.5 98 88.5 100.5 93" stroke="#1F1614" strokeWidth="2.2" strokeLinecap="round" />
-      <path d="M119.5 93C122 88.5 132 88.5 134.5 93" stroke="#1F1614" strokeWidth="2.2" strokeLinecap="round" />
-
-      {/* Nose & Smile */}
-      <path d="M110 97V106C110 107.5 108 108.5 106.5 108" stroke="#C98A63" strokeWidth="2.2" strokeLinecap="round" />
-      <path
-        d="M99 116C103 122 117 122 121 116"
-        stroke="#9A3412"
-        strokeWidth="2.6"
-        strokeLinecap="round"
-        fill="#FFFFFF"
-      />
-      <path d="M99 116C104 118.5 116 118.5 121 116" stroke="#9A3412" strokeWidth="2" strokeLinecap="round" />
-
-      {/* Front Hair Waves */}
-      <path d="M110 43C92 43 72 56 68 86C74 74 88 64 107 58C109 53 110 47 110 43Z" fill="#1F1614" />
-      <path d="M110 43C128 43 148 56 152 86C146 74 132 64 113 58C111 53 110 47 110 43Z" fill="#1F1614" />
-      <path d="M83 62C90 54 99 50 106 49" stroke="#473531" strokeWidth="2.5" strokeLinecap="round" />
-      <path d="M137 62C130 54 121 50 114 49" stroke="#473531" strokeWidth="2.5" strokeLinecap="round" />
     </svg>
   );
 }
@@ -331,7 +237,7 @@ export default function App() {
       : PROJECTS.filter((p) => p.category === activeTab);
 
   const handleCopyUrl = () => {
-    navigator.clipboard?.writeText('https://pranjal-portfolioo.netlify.app');
+    navigator.clipboard?.writeText(window.location.href);
     setCopied(true);
     setTimeout(() => setCopied(false), 2200);
   };
@@ -437,15 +343,19 @@ export default function App() {
             </div>
           </div>
 
-          {/* Right Profile Card with Bitmoji Avatar */}
+          {/* Right Profile Card with Real PNG Portrait */}
           <div className="lg:col-span-5 bg-white border border-slate-200/90 rounded-3xl p-8 shadow-xs flex flex-col items-center justify-center text-center relative overflow-hidden">
             {/* Clean Slate/Blue Header Accent */}
             <div className="absolute top-0 inset-x-0 h-28 bg-gradient-to-r from-slate-900 via-slate-800 to-blue-900" />
 
-            {/* Bitmoji Avatar */}
+            {/* Portrait Photo Frame */}
             <div className="relative z-10 mt-4 mb-5">
               <div className="w-44 h-44 rounded-full p-1.5 bg-white shadow-lg ring-4 ring-slate-100">
-                <GirlBitmojiAvatar />
+                <img
+                  src={profilePhoto}
+                  alt="Pranjal Gowda"
+                  className="w-full h-full object-cover object-top rounded-full bg-sky-500"
+                />
               </div>
               <span
                 title="Available for Software & Data Science Internships"
